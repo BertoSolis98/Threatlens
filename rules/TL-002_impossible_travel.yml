@@ -1,0 +1,7 @@
+# TL-002 — Impossible Travel
+# MITRE ATT&CK: T1078 (Initial Access / Valid Accounts)
+rule_id: TL-002
+enabled: true
+config:
+  max_speed_kmh: 900      # anything faster than a commercial flight
+  min_distance_km: 100    # ignore NAT / mobile-network short hops

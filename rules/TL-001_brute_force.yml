@@ -1,0 +1,8 @@
+# TL-001 — Brute Force Authentication Attempts
+# MITRE ATT&CK: T1110 (Credential Access)
+rule_id: TL-001
+enabled: true
+config:
+  threshold: 5            # failed logins to trigger
+  window_minutes: 10      # sliding window
+  spray_user_threshold: 5 # distinct users => password spraying variant

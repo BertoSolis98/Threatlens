@@ -1,0 +1,7 @@
+# TL-004 — Suspicious PowerShell Execution
+# MITRE ATT&CK: T1059.001 (Execution)
+rule_id: TL-004
+enabled: true
+config:
+  alert_score: 4     # combined indicator score to alert
+  critical_score: 8  # score at which severity escalates to critical

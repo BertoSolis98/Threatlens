@@ -1,0 +1,214 @@
+Jul  3 02:11:00 web-01 sshd[1043]: Failed password for invalid user admin from 203.0.113.7 port 51000 ssh2
+Jul  3 02:11:25 web-01 sshd[1043]: Failed password for invalid user admin from 203.0.113.7 port 51001 ssh2
+Jul  3 02:11:50 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51002 ssh2
+Jul  3 02:12:15 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51003 ssh2
+Jul  3 02:12:40 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51004 ssh2
+Jul  3 02:13:05 web-01 sshd[1043]: Failed password for root from 203.0.113.7 port 51005 ssh2
+Jul  3 02:13:30 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51006 ssh2
+Jul  3 02:13:55 web-01 sshd[1043]: Failed password for root from 203.0.113.7 port 51007 ssh2
+Jul  3 02:14:20 web-01 sshd[1043]: Failed password for invalid user admin from 203.0.113.7 port 51008 ssh2
+Jul  3 02:14:45 web-01 sshd[1043]: Failed password for root from 203.0.113.7 port 51009 ssh2
+Jul  3 02:15:10 web-01 sshd[1043]: Failed password for root from 203.0.113.7 port 51010 ssh2
+Jul  3 02:15:35 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51011 ssh2
+Jul  3 02:16:00 web-01 sshd[1043]: Failed password for root from 203.0.113.7 port 51012 ssh2
+Jul  3 02:16:25 web-01 sshd[1043]: Failed password for deploy from 203.0.113.7 port 51013 ssh2
+Jul  3 02:18:00 web-01 sshd[1043]: Accepted password for deploy from 203.0.113.7 port 51944 ssh2
+Jul  3 04:40:00 bastion sshd[2210]: Failed password for a.reyes from 198.51.100.23 port 52000 ssh2
+Jul  3 04:40:40 bastion sshd[2210]: Failed password for j.nguyen from 198.51.100.23 port 52001 ssh2
+Jul  3 04:41:20 bastion sshd[2210]: Failed password for m.okafor from 198.51.100.23 port 52002 ssh2
+Jul  3 04:42:00 bastion sshd[2210]: Failed password for s.patel from 198.51.100.23 port 52003 ssh2
+Jul  3 04:42:40 bastion sshd[2210]: Failed password for k.williams from 198.51.100.23 port 52004 ssh2
+Jul  3 04:43:20 bastion sshd[2210]: Failed password for c.zhang from 198.51.100.23 port 52005 ssh2
+Jul  3 04:44:00 bastion sshd[2210]: Failed password for backup_ops from 198.51.100.23 port 52006 ssh2
+Jul  3 04:44:40 bastion sshd[2210]: Failed password for root from 198.51.100.23 port 52007 ssh2
+Jul  3 07:27:44 app-01 sshd[3419]: Accepted publickey for deploy from 10.0.4.22 port 56329 ssh2
+Jul  3 07:31:50 app-01 sshd[3590]: Accepted publickey for deploy from 10.0.4.22 port 57529 ssh2
+Jul  3 07:36:34 web-02 sshd[4919]: Accepted publickey for k.williams from 64.201.10.47 port 58864 ssh2
+Jul  3 07:40:37 bastion sshd[3088]: Accepted publickey for k.williams from 64.201.10.47 port 42529 ssh2
+Jul  3 07:42:00 web-02 sshd[1912]: Accepted publickey for a.reyes from 64.201.10.44 port 51525 ssh2
+Jul  3 07:45:56 app-01 sshd[1102]: Accepted publickey for backup_ops from 10.0.4.40 port 50674 ssh2
+Jul  3 07:47:03 web-01 sshd[6594]: Accepted publickey for a.reyes from 64.201.10.44 port 58755 ssh2
+Jul  3 07:49:59 web-01 sshd[6849]: Accepted publickey for s.patel from 98.180.12.9 port 52618 ssh2
+Jul  3 07:51:25 web-01 sshd[6806]: Accepted publickey for a.reyes from 64.201.10.44 port 54222 ssh2
+Jul  3 07:51:33 app-01 sshd[7440]: Accepted publickey for backup_ops from 10.0.4.40 port 58296 ssh2
+Jul  3 07:56:20 web-02 sshd[4970]: Accepted publickey for a.reyes from 64.201.10.44 port 54031 ssh2
+Jul  3 07:57:10 web-01 sshd[4500]: Accepted publickey for k.williams from 64.201.10.47 port 46287 ssh2
+Jul  3 08:10:40 bastion sshd[4417]: Accepted publickey for s.patel from 98.180.12.9 port 48233 ssh2
+Jul  3 08:15:24 web-02 sudo:   a.reyes : TTY=pts/0 ; PWD=/home/a.reyes ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 08:18:12 app-01 sshd[7415]: Accepted publickey for backup_ops from 10.0.4.40 port 40408 ssh2
+Jul  3 08:29:15 app-01 sshd[4645]: Accepted publickey for m.okafor from 73.155.88.12 port 59811 ssh2
+Jul  3 08:31:58 web-01 sshd[3706]: Accepted publickey for s.patel from 98.180.12.9 port 55606 ssh2
+Jul  3 08:35:40 bastion sshd[8149]: Accepted publickey for m.okafor from 73.155.88.12 port 47276 ssh2
+Jul  3 08:41:09 app-01 sshd[5414]: Accepted publickey for c.zhang from 10.0.4.31 port 54217 ssh2
+Jul  3 08:42:00 app-01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 08:48:50 app-01 sshd[6005]: Accepted publickey for a.reyes from 64.201.10.44 port 54288 ssh2
+Jul  3 08:53:04 bastion sudo:   c.zhang : TTY=pts/0 ; PWD=/home/c.zhang ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 08:53:59 bastion sshd[7613]: Accepted publickey for s.patel from 98.180.12.9 port 57274 ssh2
+Jul  3 08:55:33 web-01 sshd[6007]: Accepted publickey for j.nguyen from 64.201.10.51 port 43903 ssh2
+Jul  3 08:57:55 web-02 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 09:02:34 web-01 sshd[4368]: Accepted publickey for c.zhang from 10.0.4.31 port 54324 ssh2
+Jul  3 09:03:40 app-01 sshd[1460]: Accepted publickey for backup_ops from 10.0.4.40 port 52466 ssh2
+Jul  3 09:05:00 bastion sshd[3001]: Accepted publickey for a.reyes from 64.201.10.44 port 50412 ssh2
+Jul  3 09:05:45 app-01 sshd[2185]: Accepted publickey for a.reyes from 64.201.10.44 port 46348 ssh2
+Jul  3 09:05:58 bastion sshd[6757]: Accepted publickey for deploy from 10.0.4.22 port 46230 ssh2
+Jul  3 09:06:14 web-02 sshd[2549]: Accepted publickey for c.zhang from 10.0.4.31 port 44450 ssh2
+Jul  3 09:06:33 app-01 sshd[7080]: Accepted publickey for m.okafor from 73.155.88.12 port 48771 ssh2
+Jul  3 09:40:28 app-01 sshd[4964]: Accepted publickey for deploy from 10.0.4.22 port 43523 ssh2
+Jul  3 09:45:30 web-01 sshd[5323]: Accepted publickey for k.williams from 64.201.10.47 port 40990 ssh2
+Jul  3 09:46:00 bastion sshd[3002]: Accepted password for a.reyes from 185.220.101.9 port 41320 ssh2
+Jul  3 09:56:30 bastion sshd[4714]: Accepted publickey for s.patel from 98.180.12.9 port 57699 ssh2
+Jul  3 10:04:04 web-02 sshd[3136]: Accepted publickey for j.nguyen from 64.201.10.51 port 51826 ssh2
+Jul  3 10:05:09 web-01 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 10:08:47 app-01 sshd[8070]: Accepted publickey for deploy from 10.0.4.22 port 48421 ssh2
+Jul  3 10:09:43 bastion sshd[6295]: Accepted publickey for s.patel from 98.180.12.9 port 53275 ssh2
+Jul  3 10:22:42 web-02 sshd[2015]: Accepted publickey for s.patel from 98.180.12.9 port 46275 ssh2
+Jul  3 10:27:16 bastion sudo:   c.zhang : TTY=pts/0 ; PWD=/home/c.zhang ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 10:30:52 bastion sshd[2914]: Accepted publickey for c.zhang from 10.0.4.31 port 50627 ssh2
+Jul  3 10:33:30 web-01 sshd[1304]: Accepted publickey for c.zhang from 10.0.4.31 port 51464 ssh2
+Jul  3 10:47:57 bastion sudo:   m.okafor : TTY=pts/0 ; PWD=/home/m.okafor ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 10:55:49 bastion sshd[4255]: Accepted publickey for k.williams from 64.201.10.47 port 59182 ssh2
+Jul  3 11:01:09 bastion sshd[8397]: Accepted publickey for m.okafor from 73.155.88.12 port 42632 ssh2
+Jul  3 11:04:40 web-01 sshd[6555]: Accepted publickey for a.reyes from 64.201.10.44 port 47013 ssh2
+Jul  3 11:05:56 web-02 sshd[6897]: Accepted publickey for m.okafor from 73.155.88.12 port 44894 ssh2
+Jul  3 11:07:02 web-02 sshd[6934]: Accepted publickey for a.reyes from 64.201.10.44 port 49196 ssh2
+Jul  3 11:09:44 bastion sshd[4883]: Accepted publickey for a.reyes from 64.201.10.44 port 49810 ssh2
+Jul  3 11:12:42 bastion sshd[5587]: Accepted publickey for j.nguyen from 64.201.10.51 port 57206 ssh2
+Jul  3 11:13:41 web-02 sshd[3185]: Failed password for s.patel from 98.180.12.9 port 53228 ssh2
+Jul  3 11:15:26 bastion sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 11:19:12 web-02 sshd[6250]: Failed password for k.williams from 64.201.10.47 port 50357 ssh2
+Jul  3 11:20:34 web-01 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 11:26:49 bastion sshd[6716]: Failed password for j.nguyen from 64.201.10.51 port 46838 ssh2
+Jul  3 11:35:14 app-01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 11:35:20 web-01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 11:37:06 web-01 sshd[4965]: Accepted publickey for m.okafor from 73.155.88.12 port 58364 ssh2
+Jul  3 11:39:27 bastion sshd[8316]: Accepted publickey for a.reyes from 64.201.10.44 port 51110 ssh2
+Jul  3 11:48:16 web-02 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 11:48:27 web-01 sudo:   s.patel : TTY=pts/0 ; PWD=/home/s.patel ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 11:50:55 web-02 sshd[4246]: Failed password for k.williams from 64.201.10.47 port 44107 ssh2
+Jul  3 11:53:28 web-01 sshd[6407]: Accepted publickey for m.okafor from 73.155.88.12 port 50299 ssh2
+Jul  3 12:01:44 app-01 sshd[7330]: Accepted publickey for c.zhang from 10.0.4.31 port 43357 ssh2
+Jul  3 12:02:49 web-01 sshd[1363]: Accepted publickey for k.williams from 64.201.10.47 port 59753 ssh2
+Jul  3 12:08:16 app-01 sshd[1722]: Accepted publickey for s.patel from 98.180.12.9 port 43473 ssh2
+Jul  3 12:12:37 app-01 sshd[5088]: Accepted publickey for s.patel from 98.180.12.9 port 48571 ssh2
+Jul  3 12:15:11 web-02 sshd[6280]: Failed password for k.williams from 64.201.10.47 port 57051 ssh2
+Jul  3 12:15:50 app-01 sudo:   backup_ops : TTY=pts/0 ; PWD=/home/backup_ops ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 12:16:28 web-01 sshd[5286]: Accepted publickey for m.okafor from 73.155.88.12 port 40052 ssh2
+Jul  3 12:34:38 app-01 sshd[8038]: Accepted publickey for a.reyes from 64.201.10.44 port 54726 ssh2
+Jul  3 12:39:13 bastion sshd[7489]: Accepted publickey for m.okafor from 73.155.88.12 port 48805 ssh2
+Jul  3 12:43:06 app-01 sshd[7836]: Accepted publickey for c.zhang from 10.0.4.31 port 43473 ssh2
+Jul  3 12:45:13 web-02 sshd[3325]: Accepted publickey for a.reyes from 64.201.10.44 port 43290 ssh2
+Jul  3 12:49:09 web-02 sshd[5767]: Accepted publickey for k.williams from 64.201.10.47 port 49746 ssh2
+Jul  3 12:50:18 app-01 sshd[2754]: Accepted publickey for j.nguyen from 64.201.10.51 port 55742 ssh2
+Jul  3 12:52:35 web-02 sudo:   m.okafor : TTY=pts/0 ; PWD=/home/m.okafor ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 13:11:55 bastion sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 13:12:40 web-01 sshd[3368]: Accepted publickey for backup_ops from 10.0.4.40 port 47963 ssh2
+Jul  3 13:14:28 web-02 sshd[6687]: Accepted publickey for j.nguyen from 64.201.10.51 port 40140 ssh2
+Jul  3 13:20:21 app-01 sshd[3156]: Accepted publickey for j.nguyen from 64.201.10.51 port 57562 ssh2
+Jul  3 13:20:51 web-02 sshd[4780]: Accepted publickey for s.patel from 98.180.12.9 port 44182 ssh2
+Jul  3 13:22:16 app-01 sshd[5040]: Failed password for a.reyes from 64.201.10.44 port 51401 ssh2
+Jul  3 13:24:47 web-02 sshd[3042]: Accepted publickey for c.zhang from 10.0.4.31 port 42498 ssh2
+Jul  3 13:25:30 web-01 sshd[8825]: Accepted publickey for m.okafor from 73.155.88.12 port 56277 ssh2
+Jul  3 13:33:34 web-01 sshd[3206]: Accepted publickey for s.patel from 98.180.12.9 port 50531 ssh2
+Jul  3 13:36:38 web-01 sshd[2763]: Accepted publickey for deploy from 10.0.4.22 port 54110 ssh2
+Jul  3 13:39:32 web-01 sshd[1411]: Accepted publickey for backup_ops from 10.0.4.40 port 43353 ssh2
+Jul  3 13:43:53 web-01 sshd[2037]: Accepted publickey for j.nguyen from 64.201.10.51 port 40558 ssh2
+Jul  3 13:46:25 web-02 sshd[6771]: Accepted publickey for j.nguyen from 64.201.10.51 port 46063 ssh2
+Jul  3 13:50:45 app-01 sshd[6091]: Accepted publickey for c.zhang from 10.0.4.31 port 55392 ssh2
+Jul  3 13:52:34 web-02 sshd[1006]: Accepted publickey for m.okafor from 73.155.88.12 port 48567 ssh2
+Jul  3 13:52:45 bastion sudo:   a.reyes : TTY=pts/0 ; PWD=/home/a.reyes ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 14:05:20 web-02 sshd[4663]: Accepted publickey for backup_ops from 10.0.4.40 port 42933 ssh2
+Jul  3 14:25:38 web-02 sshd[6114]: Accepted publickey for a.reyes from 64.201.10.44 port 55811 ssh2
+Jul  3 14:25:39 app-01 sshd[2714]: Accepted publickey for c.zhang from 10.0.4.31 port 45233 ssh2
+Jul  3 14:33:39 web-02 sshd[8899]: Accepted publickey for a.reyes from 64.201.10.44 port 42216 ssh2
+Jul  3 14:37:24 web-02 sshd[7147]: Accepted publickey for c.zhang from 10.0.4.31 port 49031 ssh2
+Jul  3 14:41:50 web-02 sshd[3977]: Accepted publickey for k.williams from 64.201.10.47 port 59705 ssh2
+Jul  3 14:59:27 bastion sshd[2854]: Failed password for s.patel from 98.180.12.9 port 46012 ssh2
+Jul  3 15:01:44 bastion sshd[4162]: Accepted publickey for a.reyes from 64.201.10.44 port 57321 ssh2
+Jul  3 15:02:11 app-01 sudo:   m.okafor : TTY=pts/0 ; PWD=/home/m.okafor ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 15:03:59 web-01 sudo:   c.zhang : TTY=pts/0 ; PWD=/home/c.zhang ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 15:11:49 bastion sshd[4628]: Accepted publickey for a.reyes from 64.201.10.44 port 59128 ssh2
+Jul  3 15:13:34 app-01 sudo:   a.reyes : TTY=pts/0 ; PWD=/home/a.reyes ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 15:20:18 app-01 sshd[2985]: Accepted publickey for k.williams from 64.201.10.47 port 41418 ssh2
+Jul  3 15:20:49 app-01 sshd[6049]: Accepted publickey for j.nguyen from 64.201.10.51 port 41705 ssh2
+Jul  3 15:20:53 app-01 sshd[5307]: Accepted publickey for m.okafor from 73.155.88.12 port 57630 ssh2
+Jul  3 15:21:58 bastion sshd[4443]: Accepted publickey for backup_ops from 10.0.4.40 port 44230 ssh2
+Jul  3 15:22:03 bastion sshd[8135]: Accepted publickey for deploy from 10.0.4.22 port 53677 ssh2
+Jul  3 15:23:26 web-02 sshd[2912]: Accepted publickey for m.okafor from 73.155.88.12 port 46977 ssh2
+Jul  3 15:27:15 bastion sudo:   k.williams : TTY=pts/0 ; PWD=/home/k.williams ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 15:39:09 app-01 sshd[7917]: Accepted publickey for s.patel from 98.180.12.9 port 45543 ssh2
+Jul  3 15:40:10 web-01 sshd[1089]: Failed password for backup_ops from 10.0.4.40 port 40230 ssh2
+Jul  3 15:42:01 web-01 sshd[2453]: Accepted publickey for backup_ops from 10.0.4.40 port 59151 ssh2
+Jul  3 15:45:59 web-01 sudo:   backup_ops : TTY=pts/0 ; PWD=/home/backup_ops ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 15:48:20 app-01 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 15:51:05 bastion sshd[2139]: Accepted publickey for s.patel from 98.180.12.9 port 48410 ssh2
+Jul  3 15:53:16 web-02 sshd[3760]: Accepted publickey for a.reyes from 64.201.10.44 port 53993 ssh2
+Jul  3 15:55:33 web-02 sshd[5047]: Accepted publickey for s.patel from 98.180.12.9 port 50354 ssh2
+Jul  3 15:59:07 app-01 sshd[5505]: Accepted publickey for c.zhang from 10.0.4.31 port 57106 ssh2
+Jul  3 16:00:58 web-01 sudo:   c.zhang : TTY=pts/0 ; PWD=/home/c.zhang ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 16:11:08 bastion sshd[5091]: Accepted publickey for k.williams from 64.201.10.47 port 44227 ssh2
+Jul  3 16:12:12 web-01 sudo:   a.reyes : TTY=pts/0 ; PWD=/home/a.reyes ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 16:12:41 app-01 sshd[3481]: Accepted publickey for c.zhang from 10.0.4.31 port 57895 ssh2
+Jul  3 16:15:49 web-02 sshd[6703]: Accepted publickey for m.okafor from 73.155.88.12 port 42221 ssh2
+Jul  3 16:16:51 web-01 sshd[8842]: Accepted publickey for deploy from 10.0.4.22 port 57217 ssh2
+Jul  3 16:18:25 bastion sshd[4858]: Accepted publickey for a.reyes from 64.201.10.44 port 49015 ssh2
+Jul  3 16:21:27 web-01 sshd[6851]: Accepted publickey for deploy from 10.0.4.22 port 58199 ssh2
+Jul  3 16:22:32 web-02 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/docker ps
+Jul  3 16:24:01 web-02 sshd[5322]: Accepted publickey for a.reyes from 64.201.10.44 port 41939 ssh2
+Jul  3 16:35:33 bastion sshd[2090]: Accepted publickey for c.zhang from 10.0.4.31 port 41031 ssh2
+Jul  3 16:36:49 web-01 sshd[8784]: Accepted publickey for a.reyes from 64.201.10.44 port 53351 ssh2
+Jul  3 16:41:16 web-01 sshd[8664]: Accepted publickey for s.patel from 98.180.12.9 port 44275 ssh2
+Jul  3 16:43:54 app-01 sshd[2085]: Accepted publickey for k.williams from 64.201.10.47 port 41058 ssh2
+Jul  3 16:45:56 bastion sshd[6970]: Accepted publickey for a.reyes from 64.201.10.44 port 49420 ssh2
+Jul  3 16:50:53 web-01 sshd[1697]: Accepted publickey for a.reyes from 64.201.10.44 port 44232 ssh2
+Jul  3 16:53:05 web-02 sshd[1066]: Accepted publickey for deploy from 10.0.4.22 port 54313 ssh2
+Jul  3 16:58:24 web-01 sshd[5660]: Accepted publickey for m.okafor from 73.155.88.12 port 56524 ssh2
+Jul  3 16:59:29 web-01 sshd[8780]: Failed password for c.zhang from 10.0.4.31 port 56583 ssh2
+Jul  3 16:59:34 web-02 sshd[4043]: Accepted publickey for k.williams from 64.201.10.47 port 50904 ssh2
+Jul  3 17:03:24 bastion sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 17:12:06 web-02 sshd[6163]: Accepted publickey for j.nguyen from 64.201.10.51 port 58023 ssh2
+Jul  3 17:14:02 web-01 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 17:14:36 app-01 sshd[8211]: Accepted publickey for a.reyes from 64.201.10.44 port 58423 ssh2
+Jul  3 17:16:20 web-01 sshd[5554]: Accepted publickey for backup_ops from 10.0.4.40 port 49364 ssh2
+Jul  3 17:19:54 web-02 sshd[5214]: Accepted publickey for deploy from 10.0.4.22 port 57336 ssh2
+Jul  3 17:20:47 app-01 sshd[5870]: Failed password for s.patel from 98.180.12.9 port 56163 ssh2
+Jul  3 17:25:57 app-01 sshd[4204]: Accepted publickey for j.nguyen from 64.201.10.51 port 53224 ssh2
+Jul  3 17:38:28 bastion sshd[7837]: Failed password for s.patel from 98.180.12.9 port 44160 ssh2
+Jul  3 17:39:39 bastion sshd[1946]: Accepted publickey for c.zhang from 10.0.4.31 port 59399 ssh2
+Jul  3 17:46:39 bastion sshd[2335]: Accepted publickey for backup_ops from 10.0.4.40 port 40683 ssh2
+Jul  3 17:50:23 bastion sshd[7138]: Accepted publickey for s.patel from 98.180.12.9 port 46715 ssh2
+Jul  3 17:50:26 bastion sshd[6999]: Accepted publickey for k.williams from 64.201.10.47 port 55502 ssh2
+Jul  3 17:51:28 bastion sshd[7063]: Accepted publickey for backup_ops from 10.0.4.40 port 50056 ssh2
+Jul  3 17:52:16 bastion sshd[1473]: Accepted publickey for c.zhang from 10.0.4.31 port 51102 ssh2
+Jul  3 17:54:11 web-01 sshd[2448]: Accepted publickey for deploy from 10.0.4.22 port 53928 ssh2
+Jul  3 17:55:58 web-01 sshd[7621]: Accepted publickey for k.williams from 64.201.10.47 port 53942 ssh2
+Jul  3 17:57:39 web-01 sshd[2514]: Accepted publickey for a.reyes from 64.201.10.44 port 46449 ssh2
+Jul  3 18:04:04 bastion sudo:   s.patel : TTY=pts/0 ; PWD=/home/s.patel ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 18:05:08 app-01 sudo:   m.okafor : TTY=pts/0 ; PWD=/home/m.okafor ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jul  3 18:06:48 web-02 sshd[2144]: Accepted publickey for deploy from 10.0.4.22 port 45344 ssh2
+Jul  3 18:15:24 bastion sshd[3705]: Accepted publickey for j.nguyen from 64.201.10.51 port 40094 ssh2
+Jul  3 18:17:28 app-01 sshd[7347]: Accepted publickey for m.okafor from 73.155.88.12 port 52042 ssh2
+Jul  3 18:17:40 bastion sudo:   a.reyes : TTY=pts/0 ; PWD=/home/a.reyes ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 18:19:21 bastion sshd[6752]: Accepted publickey for s.patel from 98.180.12.9 port 51091 ssh2
+Jul  3 18:21:38 app-01 sshd[7403]: Failed password for m.okafor from 73.155.88.12 port 48771 ssh2
+Jul  3 18:28:35 bastion sudo:   backup_ops : TTY=pts/0 ; PWD=/home/backup_ops ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 18:33:11 app-01 sshd[5719]: Accepted publickey for c.zhang from 10.0.4.31 port 59472 ssh2
+Jul  3 18:33:16 app-01 sudo:   s.patel : TTY=pts/0 ; PWD=/home/s.patel ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 18:34:11 app-01 sshd[5617]: Accepted publickey for backup_ops from 10.0.4.40 port 49748 ssh2
+Jul  3 18:34:24 web-02 sshd[4910]: Accepted publickey for s.patel from 98.180.12.9 port 57202 ssh2
+Jul  3 18:34:58 app-01 sudo:   s.patel : TTY=pts/0 ; PWD=/home/s.patel ; USER=root ; COMMAND=/usr/bin/journalctl -u app.service
+Jul  3 18:40:01 app-01 sudo:   j.nguyen : TTY=pts/0 ; PWD=/home/j.nguyen ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jul  3 18:53:21 web-02 sshd[8554]: Accepted publickey for c.zhang from 10.0.4.31 port 53681 ssh2
+Jul  3 18:55:52 bastion sshd[5986]: Accepted publickey for s.patel from 98.180.12.9 port 43845 ssh2
+Jul  3 18:57:14 bastion sshd[6239]: Accepted publickey for deploy from 10.0.4.22 port 59129 ssh2
+Jul  3 19:00:49 app-01 sshd[4633]: Accepted publickey for deploy from 10.0.4.22 port 59018 ssh2
+Jul  3 19:03:16 app-01 sshd[2306]: Accepted publickey for s.patel from 98.180.12.9 port 40835 ssh2
+Jul  3 19:12:10 web-02 sshd[6723]: Accepted publickey for deploy from 10.0.4.22 port 41386 ssh2
+Jul  3 19:17:20 app-01 sshd[4530]: Accepted publickey for backup_ops from 10.0.4.40 port 43437 ssh2
+Jul  3 19:17:24 app-01 sshd[3756]: Accepted publickey for m.okafor from 73.155.88.12 port 47924 ssh2
+Jul  3 19:23:37 web-02 sshd[8238]: Accepted publickey for k.williams from 64.201.10.47 port 43391 ssh2
+Jul  3 19:25:55 web-02 sshd[8206]: Accepted publickey for k.williams from 64.201.10.47 port 50003 ssh2
+Jul  3 19:35:59 web-02 sshd[3072]: Accepted publickey for deploy from 10.0.4.22 port 52084 ssh2
+Jul  3 19:47:51 web-01 sshd[5769]: Accepted publickey for s.patel from 98.180.12.9 port 51572 ssh2
+Jul  3 19:56:21 app-01 sshd[8084]: Accepted publickey for j.nguyen from 64.201.10.51 port 43619 ssh2
+Jul  3 22:17:00 app-01 sudo:   deploy : TTY=pts/2 ; PWD=/tmp ; USER=root ; COMMAND=/bin/bash
+Jul  3 22:19:00 app-01 sudo:   deploy : TTY=pts/2 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow

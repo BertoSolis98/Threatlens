@@ -1,0 +1,8 @@
+# TL-005 — Port Scan Activity
+# MITRE ATT&CK: T1046 (Discovery)
+rule_id: TL-005
+enabled: true
+config:
+  port_threshold: 15   # distinct ports => vertical scan
+  host_threshold: 10   # distinct hosts on one port => horizontal sweep
+  window_minutes: 5

@@ -1,0 +1,6 @@
+# TL-003 — Privilege Escalation Indicators
+# MITRE ATT&CK: T1078.002 / T1136.001 / T1548.003
+rule_id: TL-003
+enabled: true
+config:
+  backdoor_window_minutes: 30  # account-create -> privileged-group-add window
